@@ -159,3 +159,8 @@ for reference: https://www.youtube.com/watch?v=ipd0shu8dCk
 ## enable Remote Control API
 
 Editor > Edit > Plugins > Search Remote Control > Select Remote Control API > restart
+
+## rest api startup automation
+
+1. use cmd `WebControl.EnableServerOnStartup`
+2. launch unreal with `-RCWebControlEnable`
