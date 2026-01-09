@@ -164,3 +164,10 @@ Editor > Edit > Plugins > Search Remote Control > Select Remote Control API > re
 
 1. use cmd `WebControl.EnableServerOnStartup`
 2. launch unreal with `-RCWebControlEnable`
+
+## Blueprints actor config (per gemini, untested)
+
+1. Create a new Actor Blueprint (e.g., BP_RemoteSnapshotter).
+2. Create a function called RequestScreenshot.
+3. Inside, use the Execute Console Command node with the command: HighResShot 1920x1080 filename="C:/Renders/Shot.png"
+4. Make sure the function has a Return Value (String) that provides the file path.
