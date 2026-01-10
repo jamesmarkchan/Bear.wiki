@@ -1,8 +1,11 @@
 # notes on creating rest interface in unreal
 
+- F9 takes screenshot in unreal editor or game engine
+
 ## References
 
 1. https://dev.epicgames.com/documentation/en-us/unreal-engine/taking-screenshots-in-unreal-engine
+2. https://www.youtube.com/watch?v=7vExw6STwFU
 
 ## install vs community 2022
 
