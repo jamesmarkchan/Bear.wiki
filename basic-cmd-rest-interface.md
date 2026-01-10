@@ -1,0 +1,54 @@
+notes to configure a basic rest cmd interface on default port 30010
+
+# environment setup
+
+## unreal engine 5.4.4
+
+## visual studio community 2022
+
+workloads
+
+.NET desktop development
+Game development w c++
+Windows 11 SDK
+Unreal Engine Installer
+Desktop development w c++
+individual components:
+
+.NET 6.0 Runtime
+.NET SDK
+critical msvc version fix
+
+MSVC v143 - VS 2022 C++ x64/x86 build tools (v14.38-17.8)
+
+## python 3
+
+create project and configure
+
+- create sim c++ project in unreal
+- r. click generate project files
+- open sln file and build project > verify builds
+- run debug version
+- verify: add the following: Modify `.Build.cs`
+    ```
+    PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore",
+                "RemoteControl", "AssetRegistry", "RemoteControlPreset" });
+    ```
+- open sln file and build project > verify builds
+- run debug version
+- Editor > Edit > Plugins > Search "Remote Control"
+    - Select Remote Control API
+    - Remote Control Web Interface (verify if needed)
+    - restart
+- build in visual studio and launch game
+- clone the Bear project and run `python/highres.py`
+    ```
+    cd
+    python highres.py
+    ```
+
+    <img width="550" height="71" alt="image" src="https://github.com/user-attachments/assets/2698ea3d-d7ec-4a85-9006-14e11ddcb227" />
+
+    file will be created in `Saved/Screenshots`
+
+    <img width="756" height="466" alt="image" src="https://github.com/user-attachments/assets/b45ad7e8-00d9-4971-93d7-4bb0dabf7297" />
