@@ -23,7 +23,7 @@ MSVC v143 - VS 2022 C++ x64/x86 build tools (v14.38-17.8)
 
 ## python 3
 
-create project and configure
+# create project and configure
 
 - create sim c++ project in unreal
 - r. click generate project files
