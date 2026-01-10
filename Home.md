@@ -1,5 +1,9 @@
 # notes on creating rest interface in unreal
 
+## References
+
+1. https://dev.epicgames.com/documentation/en-us/unreal-engine/taking-screenshots-in-unreal-engine
+
 ## install vs community 2022
 
 workloads
