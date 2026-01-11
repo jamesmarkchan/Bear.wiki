@@ -51,7 +51,7 @@ python 3 was used in this environment
 - build in visual studio and launch game
 - clone the Bear project and run `python/highres.py`
     ```
-    cd
+    cd python
     python highres.py
     ```
 
