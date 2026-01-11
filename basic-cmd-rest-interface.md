@@ -6,7 +6,9 @@ notes to configure a basic rest cmd interface on default port 30010
 
 normal install from epic games. 
 
-Note: After enabling the Remote Control API plugin node 24.11.1 appears to be packaged here:
+RCWI requires node.js but not basic rest endpoints
+
+Note: After enabling the Remote Control Web Interface plugin node 24.11.1 appears to be packaged here:
 
 `C:\Program Files\Epic Games\UE_5.4\Engine\Plugins\VirtualProduction\RemoteControlWebInterface\WebApp\Node-v16.17.0`
 
