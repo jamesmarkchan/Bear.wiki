@@ -4,11 +4,11 @@ notes to configure a basic rest cmd interface on default port 30010
 
 ## unreal engine 5.4.4
 
-Note: node 24.11.1 appears to be packaged here:
+normal install from epic games. 
+
+Note: After enabling the Remote Control API plugin node 24.11.1 appears to be packaged here:
 
 `C:\Program Files\Epic Games\UE_5.4\Engine\Plugins\VirtualProduction\RemoteControlWebInterface\WebApp\Node-v16.17.0`
-
-normal install from epic games
 
 ## visual studio community 2022
 
