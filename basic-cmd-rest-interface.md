@@ -50,20 +50,26 @@ python 3 was used in this environment
 # launch test unreal instance from this Bear project
 
 - clone this repo
-- launch the sln file
-- build solution
-- use green play button in visual studio to launch unreal editor
-
+- launch the `Bear.uproject` file
+- It will will prompt to build the Bear module > Yes
+    
+    <img width="437" height="223" alt="image" src="https://github.com/user-attachments/assets/b720abcd-6ad7-4339-9ab2-4d55efee8639" />
+    
+    - The `Binaries` will be created and the editor will launch
+    
 # test against a running instance
 
-- clone the Bear project and run `python/highres.py`
+- if not already done clone the Bear project and run `python/highres.py`
     ```
     cd python
     python highres.py
     ```
-
+    
     <img width="550" height="71" alt="image" src="https://github.com/user-attachments/assets/2698ea3d-d7ec-4a85-9006-14e11ddcb227" />
-
-    file will be created in `Saved/Screenshots`
-
+    
+- Click on the unreal editor window, a window should popup on the bottom right indicating a screenshot was created in `Saved/Screenshots`
+    
+    <img width="390" height="141" alt="image" src="https://github.com/user-attachments/assets/f4ef6731-6e2a-43e5-b463-fb45b4e2a477" />
+    
     <img width="756" height="466" alt="image" src="https://github.com/user-attachments/assets/b45ad7e8-00d9-4971-93d7-4bb0dabf7297" />
+    
