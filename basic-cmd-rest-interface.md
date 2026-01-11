@@ -51,7 +51,7 @@ python 3 was used in this environment
 
 - clone this repo
 - launch the `Bear.uproject` file
-- It will will prompt to build the Bear module > Yes
+- It will prompt you to build the Bear module > select Yes
     
     <img width="437" height="223" alt="image" src="https://github.com/user-attachments/assets/b720abcd-6ad7-4339-9ab2-4d55efee8639" />
     
