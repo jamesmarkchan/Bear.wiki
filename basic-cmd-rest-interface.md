@@ -40,9 +40,10 @@ python 3 was used in this environment
 - create sim c++ project in unreal named `<MyProject>`
 - R. click the `.uproject` > Show more options > Generate Visual Studio project files
 - open `MyProject.sln` file and build project > verify successful build
-- run debug version
+- run debug version, this launches a debug instance of the editor
 - Editor > Edit > Plugins > Search "Remote Control"
     - Select Remote Control API
+        
         <img width="902" height="103" alt="image" src="https://github.com/user-attachments/assets/a410e19d-40dd-4549-b5e6-09c43debe0f4" />
     - restart
 - unreal remote control should now be working
@@ -55,7 +56,9 @@ python 3 was used in this environment
     
     <img width="437" height="223" alt="image" src="https://github.com/user-attachments/assets/b720abcd-6ad7-4339-9ab2-4d55efee8639" />
     
-    - The `Binaries` will be created and the editor will launch
+- The `Binaries` will be created and the editor will launch
+    
+    <img width="1056" height="602" alt="image" src="https://github.com/user-attachments/assets/a15720d0-f8c1-4767-8b57-a9a41399cbe4" />
     
 # test against a running instance
 
