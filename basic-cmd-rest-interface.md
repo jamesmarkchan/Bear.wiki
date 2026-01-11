@@ -47,6 +47,7 @@ python 3 was used in this environment
 - Editor > Edit > Plugins > Search "Remote Control"
     - Select Remote Control API
     - Remote Control Web Interface (verify if needed)
+        <img width="1230" height="708" alt="image" src="https://github.com/user-attachments/assets/2acb5fc6-8bae-4947-8899-22b95ccae2ac" />
     - restart
 - build in visual studio and launch game
 - clone the Bear project and run `python/highres.py`
