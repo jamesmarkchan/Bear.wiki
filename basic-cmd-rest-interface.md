@@ -71,5 +71,7 @@ python 3 was used in this environment
     
     <img width="390" height="141" alt="image" src="https://github.com/user-attachments/assets/f4ef6731-6e2a-43e5-b463-fb45b4e2a477" />
     
+    in vs code
+    
     <img width="756" height="466" alt="image" src="https://github.com/user-attachments/assets/b45ad7e8-00d9-4971-93d7-4bb0dabf7297" />
     
