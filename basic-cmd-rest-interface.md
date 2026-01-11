@@ -40,7 +40,7 @@ python 3 was used in this environment
 - verify: add the following: Modify `.Build.cs`
     ```
     PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore",
-                "RemoteControl", "AssetRegistry", "RemoteControlPreset" });
+			"RemoteControl" });
     ```
 - open sln file and build project > verify builds
 - run debug version
