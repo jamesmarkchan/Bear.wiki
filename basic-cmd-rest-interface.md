@@ -39,7 +39,17 @@ python 3 was used in this environment
     - Select Remote Control API
         <img width="902" height="103" alt="image" src="https://github.com/user-attachments/assets/a410e19d-40dd-4549-b5e6-09c43debe0f4" />
     - restart
-- build in visual studio and launch game
+- unreal remote control should now be working
+
+# launch test unreal instance from this Bear project
+
+- clone this repo
+- launch the sln file
+- build solution
+- use green play button in visual studio to launch unreal editor
+
+# test against a running instance
+
 - clone the Bear project and run `python/highres.py`
     ```
     cd python
