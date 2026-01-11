@@ -37,13 +37,6 @@ python 3 was used in this environment
 - R. click the `.uproject` > Show more options > Generate Visual Studio project files
 - open `MyProject.sln` file and build project > verify successful build
 - run debug version
-- verify: add the following: Modify `.Build.cs`
-    ```
-    PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore",
-			"RemoteControl" });
-    ```
-- open sln file and build project > verify builds
-- run debug version
 - Editor > Edit > Plugins > Search "Remote Control"
     - Select Remote Control API
         <img width="902" height="103" alt="image" src="https://github.com/user-attachments/assets/a410e19d-40dd-4549-b5e6-09c43debe0f4" />
