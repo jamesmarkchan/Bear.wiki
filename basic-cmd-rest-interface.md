@@ -8,11 +8,9 @@ normal install from epic games
 
 ## visual studio community 2022
 
-Install with [visual studio 2022 community bootstrapper](https://aka.ms/vs/17/release/vs_community.exe) from microsoft. 
+The default community installer will only provide the current visual studio community 2026. For unreal engine 5.4.4 integration we need to install with [visual studio 2022 community bootstrapper](https://aka.ms/vs/17/release/vs_community.exe) from microsoft. 
 
-The default community installer will only provide community 2026.
-
-workloads
+workloads to install/upgrade:
 
 .NET desktop development
 Game development w c++
