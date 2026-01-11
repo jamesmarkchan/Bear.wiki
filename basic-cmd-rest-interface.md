@@ -4,6 +4,8 @@ notes to configure a basic rest cmd interface on default port 30010
 
 ## unreal engine 5.4.4
 
+normal install from epic games
+
 ## visual studio community 2022
 
 Install with [visual studio 2022 community bootstrapper](https://aka.ms/vs/17/release/vs_community.exe) from microsoft. 
@@ -27,11 +29,13 @@ MSVC v143 - VS 2022 C++ x64/x86 build tools (v14.38-17.8)
 
 ## python 3
 
+python 3 was used in this environment
+
 # create project and configure
 
-- create sim c++ project in unreal
-- r. click generate project files
-- open sln file and build project > verify builds
+- create sim c++ project in unreal named `<MyProject>`
+- R. click the `.uproject` > Show more options > Generate Visual Studio project files
+- open `MyProject.sln` file and build project > verify successful build
 - run debug version
 - verify: add the following: Modify `.Build.cs`
     ```
