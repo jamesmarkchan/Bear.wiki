@@ -6,6 +6,10 @@ notes to configure a basic rest cmd interface on default port 30010
 
 ## visual studio community 2022
 
+Install with [visual studio 2022 community bootstrapper](https://aka.ms/vs/17/release/vs_community.exe) from microsoft. 
+
+The default community installer will only provide community 2026.
+
 workloads
 
 .NET desktop development
